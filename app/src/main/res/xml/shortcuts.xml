@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="scan" android:enabled="true" android:icon="@drawable/ic_shortcut_scan" android:shortcutShortLabel="@string/scan">
+        <intent android:action="app.pdfly.action.SCAN" android:targetPackage="app.pdfly" android:targetClass="app.pdfly.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="merge" android:enabled="true" android:icon="@drawable/ic_shortcut_merge" android:shortcutShortLabel="@string/tool_merge">
+        <intent android:action="app.pdfly.action.TOOL" android:targetPackage="app.pdfly" android:targetClass="app.pdfly.MainActivity"><extra android:name="tool" android:value="MERGE" /></intent>
+    </shortcut>
+    <shortcut android:shortcutId="compress" android:enabled="true" android:icon="@drawable/ic_shortcut_compress" android:shortcutShortLabel="@string/tool_compress">
+        <intent android:action="app.pdfly.action.TOOL" android:targetPackage="app.pdfly" android:targetClass="app.pdfly.MainActivity"><extra android:name="tool" android:value="COMPRESS" /></intent>
+    </shortcut>
+    <shortcut android:shortcutId="images" android:enabled="true" android:icon="@drawable/ic_shortcut_images" android:shortcutShortLabel="@string/tool_images">
+        <intent android:action="app.pdfly.action.TOOL" android:targetPackage="app.pdfly" android:targetClass="app.pdfly.MainActivity"><extra android:name="tool" android:value="IMAGES" /></intent>
+    </shortcut>
+</shortcuts>

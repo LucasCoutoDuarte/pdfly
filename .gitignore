@@ -1,0 +1,30 @@
+# Gerados
+.gradle/
+.kotlin/
+build/
+entrega/
+*.apk
+*.aab
+!/PDFly-*-arm64.apk
+
+# Do computador de cada pessoa
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Confidenciais: nunca enviar
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+google-services.json
+client_secret*.json
+credentials*.json
+.env
+.env.*

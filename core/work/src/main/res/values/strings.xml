@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="work_channel">Documents in progress</string>
+    <string name="work_running">Preparing your document</string>
+    <string name="work_cancel">Cancel</string>
+</resources>

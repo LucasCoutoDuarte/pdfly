@@ -1,0 +1,8 @@
+<!-- Status bar version of the mark: one color and no letters, which would not be readable at 24dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:scaleX="0.0355" android:scaleY="0.0355" android:translateX="-6.424" android:translateY="-4.330">
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M286,160H590V236A84,84 0 0 0 674,320H748V482C660,488 580,540 512,618C414,560 306,560 210,612V236A76,76 0 0 1 286,160Z" />
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M626,164V236A48,48 0 0 0 674,284H746Z" />
+        <path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M212,653C312,594 414,600 512,663C605,555 705,506 826,516L776,688C692,673 605,698 512,760C410,709 312,680 212,653Z" />
+    </group>
+</vector>

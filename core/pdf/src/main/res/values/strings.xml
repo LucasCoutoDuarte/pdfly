@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tag_merged">merged</string>
+    <string name="tag_interleaved">interleaved</string>
+    <string name="tag_halves">halves</string>
+    <string name="tag_organized">organized</string>
+    <string name="tag_rotated">rotated</string>
+    <string name="tag_cropped">cropped</string>
+    <string name="tag_resized">resized</string>
+    <string name="tag_mirrored">mirrored</string>
+    <string name="tag_watermarked">watermarked</string>
+    <string name="tag_numbered">numbered</string>
+    <string name="tag_filled">filled</string>
+    <string name="tag_details">details</string>
+    <string name="tag_protected">protected</string>
+    <string name="tag_unlocked">unlocked</string>
+    <string name="tag_compressed">compressed</string>
+    <string name="tag_redacted">redacted</string>
+    <string name="tag_searchable">searchable</string>
+    <string name="tag_nup">%1$d_per_sheet</string>
+    <string name="tag_images">images</string>
+</resources>

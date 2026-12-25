@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tag_merged">unido</string>
+    <string name="tag_interleaved">intercalado</string>
+    <string name="tag_halves">metades</string>
+    <string name="tag_organized">organizado</string>
+    <string name="tag_rotated">girado</string>
+    <string name="tag_cropped">recortado</string>
+    <string name="tag_resized">redimensionado</string>
+    <string name="tag_mirrored">espelhado</string>
+    <string name="tag_watermarked">marca_dagua</string>
+    <string name="tag_numbered">numerado</string>
+    <string name="tag_filled">preenchido</string>
+    <string name="tag_details">metadados</string>
+    <string name="tag_protected">protegido</string>
+    <string name="tag_unlocked">desbloqueado</string>
+    <string name="tag_compressed">comprimido</string>
+    <string name="tag_redacted">tarjado</string>
+    <string name="tag_searchable">pesquisavel</string>
+    <string name="tag_nup">%1$d_por_folha</string>
+    <string name="tag_images">imagens</string>
+</resources>
